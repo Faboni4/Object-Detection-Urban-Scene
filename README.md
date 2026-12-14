@@ -1,4 +1,4 @@
-# Urban Scene Object Detection Dataset (CVAT / COCO 1.0)
+# Urban Scene Object Detection Dataset
 
 ## Project Overview
 A multi-class 2D bounding-box object detection dataset of street and urban scenes. Built under strict computer vision quality guidelines, this dataset covers four core street classes (`PERSON`, `CAR`, `BICYCLE`, `DOG`) and demonstrates precision box tightness, visible-only occlusion boundaries, rider-vehicle separation, and negative filtering for reflections and non-real objects.
@@ -6,7 +6,7 @@ A multi-class 2D bounding-box object detection dataset of street and urban scene
 * **Annotation Tool:** CVAT (Computer Vision Annotation Tool)
 * **Task Type:** 2D Object Detection (Axis-Aligned Bounding Boxes)
 * **Export Format:** COCO 1.0 (`instances_default.json`)
-* **Dataset Scale:** 36 images / 144 annotated object instances
+* **Dataset Scale:** 35 images / 144 annotated object instances
 * **Target Classes:** `PERSON`, `CAR`, `BICYCLE`, `DOG` (plus `FLAG` escalation for ambiguous cases)
 
 ---
