@@ -1,4 +1,4 @@
-# Urban Scene Object Detection Dataset (CVAT / COCO 1.0)
+# Urban Scene Object Detection Dataset
 
 ## Project Overview
 A multi-class 2D bounding-box object detection dataset of street and urban scenes. 
@@ -12,7 +12,7 @@ A multi-class 2D bounding-box object detection dataset of street and urban scene
 ---
 
 ## Annotation Preview
-![CVAT Urban Object Detection Preview](examples/preview.png)
+![CVAT Urban Object Detection Preview](examples/Object-detection-screenshot.png)
 
 ---
 
